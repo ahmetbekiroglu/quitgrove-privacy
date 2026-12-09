@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuitGrove — Gizlilik Politikası / Privacy Policy</title>
+  <meta name="description" content="QuitGrove (com.quitgrove.app) Gizlilik Politikası / Privacy Policy">
+  <style>
+    :root {
+      --bg: #f6f5ed;
+      --surface: #ffffff;
+      --sage: #dde8d9;
+      --primary: #224637;
+      --accent: #47745d;
+      --text: #1f2a24;
+      --muted: #52635a;
+      --border: #d7dfd3;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand svg {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      border-radius: 12px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    .pkg {
+      margin: 2px 0 0;
+      font-size: 0.875rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      background: var(--sage);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+
+    .lang-tab {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-tab[aria-selected="true"] {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .lang-tab:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 2px 12px rgba(34, 70, 55, 0.05);
+    }
+
+    @media (min-width: 600px) {
+      .card {
+        padding: 36px 40px;
+      }
+    }
+
+    .summary-banner {
+      background: var(--sage);
+      color: var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: var(--bg);
+      color: var(--primary);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .contact-box {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+    }
+
+    .panel[hidden] {
+      display: none;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.825rem;
+      color: var(--muted);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .lang-tabs {
+        display: none;
+      }
+      .panel[hidden] {
+        display: block;
+        margin-top: 32px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="QuitGrove">
+          <rect width="512" height="512" rx="116" fill="#DDE8D9"/>
+          <path d="M304 335a100 100 0 1 1 50-96" fill="none" stroke="#224637" stroke-width="27" stroke-linecap="round"/>
+          <path d="M252 290c39-72 102-78 125-65-11 61-56 89-115 82l46-43c-19 8-38 19-56 26Z" fill="#47745D"/>
+          <path d="m262 299 61 61" fill="none" stroke="#224637" stroke-width="27" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h1>QuitGrove</h1>
+          <p class="pkg">com.quitgrove.app</p>
+        </div>
+      </div>
+
+      <div class="lang-tabs" role="tablist" aria-label="Dil seçimi / Language selector">
+        <button id="tab-tr" class="lang-tab" role="tab" aria-selected="true" aria-controls="panel-tr" type="button">Türkçe</button>
+        <button id="tab-en" class="lang-tab" role="tab" aria-selected="false" aria-controls="panel-en" type="button">English</button>
+      </div>
+    </header>
+
+    <article class="card">
+      <!-- TÜRKÇE -->
+      <section id="panel-tr" class="panel" role="tabpanel" aria-labelledby="tab-tr" lang="tr">
+        <p class="meta"><strong>Gizlilik Politikası</strong> · Son güncelleme: 9 Aralık 2026</p>
+
+        <div class="summary-banner">
+          QuitGrove gizliliğinize tam saygı duyar: Uygulama tamamen çevrimdışı çalışır, internet izni istemez ve hiçbir verinizi sunuculara göndermez.
+        </div>
+
+        <h2>1. Veri Toplama ve Çevrimdışı Çalışma</h2>
+        <p>
+          <strong>QuitGrove</strong> (<code>com.quitgrove.app</code>) tamamen çevrimdışı çalışan bir Android uygulamasıdır.
+          Uygulama <code>INTERNET</code> izni talep etmez, ağ bağlantısı kurmaz ve geliştiriciye ya da herhangi bir üçüncü taraf sunucusuna hiçbir kişisel veya anonim veri göndermez.
+        </p>
+
+        <h2>2. Yerel Veri Saklama</h2>
+        <p>
+          Sigara bırakma planınız, başlangıç tarihiniz, günlük kayıtlarınız, hedefleriniz ve bildirim tercihleriniz dahil olmak üzere uygulamaya girdiğiniz <strong>tüm veriler yalnızca kendi cihazınızda yerel olarak saklanır</strong>.
+          Hesap oluşturma veya bulut senkronizasyonu yoktur. Uygulama verilerini istediğiniz zaman uygulama içinden sıfırlayabilir veya uygulamayı cihazınızdan kaldırarak tüm yerel kayıtları tamamen silebilirsiniz.
+        </p>
+
+        <h2>3. Uygulama İzinleri</h2>
+        <p>QuitGrove yalnızca temel hatırlatma işlevi için aşağıdaki iki Android iznini kullanır:</p>
+        <ul>
+          <li>
+            <code>POST_NOTIFICATIONS</code>: Yalnızca kullanıcının kendi seçtiği yerel motivasyon ve dönüm noktası hatırlatıcı bildirimlerini göstermek için kullanılır.
+          </li>
+          <li>
+            <code>RECEIVE_BOOT_COMPLETED</code>: Cihaz yeniden başlatıldığında, kullanıcının daha önce ayarladığı yerel hatırlatıcı bildirimlerini tekrar planlamak için kullanılır.
+          </li>
+        </ul>
+        <p>Bu izinler başka hiçbir amaçla kullanılmaz ve cihaz dışına veri aktarımı yapılmaz.</p>
+
+        <h2>4. Üçüncü Parti Hizmetler, Reklam ve Analitik</h2>
+        <p>
+          QuitGrove; <strong>üçüncü parti reklam ağı, analitik SDK'sı, çökme raporlama servisi veya kullanıcı takip aracı (tracker) içermez</strong>.
+          Hiçbir veri üçüncü taraflarla paylaşılmaz veya satılmaz.
+        </p>
+
+        <h2>5. Politika Değişiklikleri</h2>
+        <p>
+          Bu gizlilik politikası gelecekte güncellenirse, güncel sürüm her zaman bu sayfada yeni güncelleme tarihiyle birlikte yayınlanacaktır.
+        </p>
+
+        <h2>6. İletişim</h2>
+        <div class="contact-box">
+          <p style="margin: 0;">
+            Gizlilik politikamızla ilgili sorularınız için bizimle iletişime geçebilirsiniz:<br>
+            <strong>E-posta:</strong> <a href="mailto:bekiroglu1455@gmail.com" style="color: var(--primary);">bekiroglu1455@gmail.com</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="panel-en" class="panel" role="tabpanel" aria-labelledby="tab-en" lang="en" hidden>
+        <p class="meta"><strong>Privacy Policy</strong> · Last updated: December 9, 2026</p>
+
+        <div class="summary-banner">
+          QuitGrove respects your privacy completely: the app works 100% offline, does not request internet permission, and never sends any data to any server.
+        </div>
+
+        <h2>1. Data Collection &amp; Offline Operation</h2>
+        <p>
+          <strong>QuitGrove</strong> (<code>com.quitgrove.app</code>) is a fully offline Android application.
+          The app does not request the <code>INTERNET</code> permission, does not make network connections, and does not transmit any personal or anonymous data to the developer or any third-party server.
+        </p>
+
+        <h2>2. Local-Only Data Storage</h2>
+        <p>
+          <strong>All data you enter</strong>—including your quit date, goals, daily logs, and reminder preferences—<strong>is stored strictly locally on your own device</strong>.
+          There is no account registration or cloud synchronization. You can clear your data from within the app or permanently remove all local data at any time by uninstalling the app.
+        </p>
+
+        <h2>3. App Permissions</h2>
+        <p>QuitGrove requests only the following two Android permissions, solely for local reminder notifications:</p>
+        <ul>
+          <li>
+            <code>POST_NOTIFICATIONS</code>: Used exclusively to display local motivation and milestone reminder notifications enabled by the user.
+          </li>
+          <li>
+            <code>RECEIVE_BOOT_COMPLETED</code>: Used exclusively to reschedule the user's local reminder alarms after the device restarts.
+          </li>
+        </ul>
+        <p>These permissions are never used for any other purpose and no data leaves your device.</p>
+
+        <h2>4. Third-Party Ads, Analytics &amp; Tracking</h2>
+        <p>
+          QuitGrove contains <strong>no third-party advertising, analytics SDKs, crash-reporting services, or tracking tools</strong>.
+          No user data is ever shared with or sold to third parties.
+        </p>
+
+        <h2>5. Changes to This Policy</h2>
+        <p>
+          If this privacy policy is updated in the future, the revised version will be posted on this page with an updated effective date.
+        </p>
+
+        <h2>6. Contact Us</h2>
+        <div class="contact-box">
+          <p style="margin: 0;">
+            If you have any questions about this Privacy Policy, please contact us at:<br>
+            <strong>Email:</strong> <a href="mailto:bekiroglu1455@gmail.com" style="color: var(--primary);">bekiroglu1455@gmail.com</a>
+          </p>
+        </div>
+      </section>
+    </article>
+
+    <footer class="footer">
+      QuitGrove (<code>com.quitgrove.app</code>)
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const tabs = [
+        { btn: document.getElementById('tab-tr'), panel: document.getElementById('panel-tr'), lang: 'tr' },
+        { btn: document.getElementById('tab-en'), panel: document.getElementById('panel-en'), lang: 'en' }
+      ];
+
+      function activate(lang) {
+        tabs.forEach(function (t) {
+          const active = t.lang === lang;
+          t.btn.setAttribute('aria-selected', String(active));
+          t.panel.hidden = !active;
+        });
+        document.documentElement.lang = lang;
+      }
+
+      tabs.forEach(function (t) {
+        t.btn.addEventListener('click', function () {
+          activate(t.lang);
+          if (history.replaceState) {
+            history.replaceState(null, '', '#' + t.lang);
+          }
+        });
+      });
+
+      if (window.location.hash === '#en') {
+        activate('en');
+      }
+    })();
+  </script>
+</body>
+</html>
